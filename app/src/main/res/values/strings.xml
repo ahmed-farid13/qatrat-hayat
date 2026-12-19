@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قطرة حياة</string>
+    <string name="lang_code">ar</string>
+    <string name="channel_name">تذكير شرب المياه</string>
+    <string name="channel_desc">إشعارات تذكيرك بشرب المياه خلال اليوم</string>
+    <string name="widget_desc">تابع كمية المياه اللي شربتها وسجّل كوب بضغطة واحدة</string>
+
+    <!-- الإشعارات والودجت -->
+    <string name="notif_drink">شربت كوب (%1$d مل)</string>
+    <string name="notif_snooze">غفوة %1$d د</string>
+    <string name="notif_progress">شربت %1$s من %2$s لتر النهارده</string>
+    <string name="widget_amount">%1$s / %2$s لتر</string>
+    <string name="widget_btn">＋ كوب (%1$d مل)</string>
+    <string-array name="reminder_messages">
+        <item>💧 وقت شرب المياه! جسمك محتاج كوب دلوقتي</item>
+        <item>🥤 كوب مياه صغير يفرق في نشاطك النهارده</item>
+        <item>💦 متنساش ترطّب جسمك، اشرب كوب مياه</item>
+        <item>🌊 قطرة حياة بتفكرك: كوب مياه يا بطل!</item>
+        <item>💧 جسمك بيشكرك على كل كوب مياه تشربه</item>
+    </string-array>
+
+    <!-- الشاشة الرئيسية -->
+    <string name="logo_desc">شعار قطرة حياة</string>
+    <string name="liters_of">لتر من %1$s</string>
+    <string name="goal_reached">🎉 ممتاز! حققت هدفك اليومي</string>
+    <string name="drink_btn">🥤 شربت كوب (%1$d مل)</string>
+    <string name="undo">تراجع عن آخر كوب</string>
+
+    <!-- الهدف -->
+    <string name="goal_title">🎯 الهدف اليومي: %1$s لتر</string>
+    <string name="base_goal">الهدف الأساسي: %1$s لتر</string>
+    <string name="smart_goal">هدف ذكي (حسب الطقس والتمرين)</string>
+    <string name="smart_hint">بيستخدم موقعك التقريبي مرة في اليوم لمعرفة درجة الحرارة. تقديرات عامة مش بديل لنصيحة الطبيب.</string>
+    <string name="bonus_weather">🌡️ +%1$d مل بسبب الحرارة (%2$d°)</string>
+    <string name="bonus_workout">🏃 +%1$d مل بسبب التمرين</string>
+    <string name="workout_add">🏃 عملت تمرين (+%1$d مل)</string>
+    <string name="workout_clear">إلغاء التمرين</string>
+    <string name="weight_label">وزنك بالكيلو (لحساب الهدف المناسب)</string>
+    <string name="calc_goal">احسب الهدف من وزني</string>
+
+    <!-- حجم الكوب -->
+    <string name="glass_title">🥛 حجم الكوب</string>
+    <string name="ml_fmt">%1$d مل</string>
+
+    <!-- التذكيرات -->
+    <string name="reminders_title">⏰ التذكيرات</string>
+    <string name="enable_reminders">تفعيل التذكير</string>
+    <string name="smart_reminder">تذكير ذكي (يزود التكرار لو متأخر عن هدفك)</string>
+    <string name="remind_every">ذكّرني كل:</string>
+    <string name="min_fmt">%1$d دقيقة</string>
+    <string name="hour_one">ساعة</string>
+    <string name="hours_fmt">%1$s ساعة</string>
+    <string name="from_hour">من الساعة: %1$s</string>
+    <string name="to_hour">إلى الساعة: %1$s</string>
+    <string name="hour_fmt">%1$d:00 %2$s</string>
+    <string name="am">ص</string>
+    <string name="pm">م</string>
+    <string name="quiet_title">🤫 ساعات الهدوء (صلاة / اجتماعات)</string>
+    <string name="quiet_hint">اضغط على الساعات اللي مش عايز تذكير فيها</string>
+
+    <!-- النغمة -->
+    <string name="sound_title">🔔 النغمة والاهتزاز</string>
+    <string name="sound_current">النغمة الحالية: %1$s</string>
+    <string name="sound_default_name">نغمة قطرة الماء (الافتراضية)</string>
+    <string name="sound_silent">صامت</string>
+    <string name="sound_custom">نغمة مخصصة</string>
+    <string name="pick_sound">🎵 اختيار نغمة من الموبايل</string>
+    <string name="pick_title">اختر نغمة التذكير</string>
+    <string name="default_sound_btn">💧 نغمة قطرة الماء الافتراضية</string>
+    <string name="vibrate">اهتزاز مع الإشعار</string>
+    <string name="test_notif">🔔 جرّب إشعار الآن</string>
+
+    <!-- المظهر واللغة -->
+    <string name="theme_title">🌙 المظهر</string>
+    <string name="theme_auto">تلقائي</string>
+    <string name="theme_light">فاتح ☀️</string>
+    <string name="theme_dark">داكن 🌙</string>
+    <string name="lang_title">🌐 اللغة</string>
+    <string name="lang_auto">تلقائي</string>
+
+    <!-- النصايح -->
+    <string name="tip_title">💡 نصيحة اليوم</string>
+    <string name="tip_next">نصيحة تانية</string>
+    <string-array name="tips">
+        <item>اشرب كوب مياه أول ما تصحى، جسمك بيفقد سوائل أثناء النوم.</item>
+        <item>لون البول الأصفر الفاتح علامة كويسة على الترطيب، والغامق غالبًا معناه إنك محتاج مياه.</item>
+        <item>العطش بيظهر بعد ما الجسم يبدأ يفقد سوائل، فاشرب قبل ما تحس بالعطش.</item>
+        <item>من علامات الجفاف: صداع، جفاف الفم، دوخة، وتعب.</item>
+        <item>كوب مياه قبل الأكل ممكن يساعدك تحس بالشبع أسرع.</item>
+        <item>خلي زجاجة مياه جنبك طول اليوم، رؤيتها بتفكرك تشرب.</item>
+        <item>الجو الحر والتمرين بيزودوا احتياجك للمياه، فزوّد الكمية في الأيام دي.</item>
+        <item>الشاي والقهوة بيحسبوا جزء من سوائلك، بس المياه تفضل الأساس.</item>
+        <item>ضيف شريحة ليمون أو خيار أو نعناع لو طعم المياه السادة بيزهقك.</item>
+        <item>اشرب على دفعات صغيرة طول اليوم بدل كمية كبيرة مرة واحدة.</item>
+        <item>الفواكه والخضار زي البطيخ والخيار فيها مياه كتير وتساعد في الترطيب.</item>
+        <item>في أيام السفر والطيران والمجهود، اشرب مياه كفاية، بسهولة بننساها.</item>
+        <item>نقص المياه الخفيف ممكن يأثر على التركيز والمزاج.</item>
+        <item>لو عندك مرض في الكلى أو القلب، اسأل دكتورك عن كمية المياه المناسبة لك قبل ما تزودها.</item>
+    </string-array>
+
+    <string name="footer">تقدر تضيف ودجت قطرة حياة لشاشتك الرئيسية: اضغط مطولًا على مساحة فاضية واختار الودجتس.\nلو الإشعارات مش بتظهر: اسمح للتطبيق بالإشعارات وأوقف توفير البطارية له.</string>
+</resources>

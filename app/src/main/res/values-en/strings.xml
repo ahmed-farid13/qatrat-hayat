@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Qatrat Hayah</string>
+    <string name="lang_code">en</string>
+    <string name="channel_name">Water reminders</string>
+    <string name="channel_desc">Notifications that remind you to drink water during the day</string>
+    <string name="widget_desc">Track your water intake and log a glass with one tap</string>
+
+    <string name="notif_drink">Drank a glass (%1$d ml)</string>
+    <string name="notif_snooze">Snooze %1$d min</string>
+    <string name="notif_progress">You drank %1$s of %2$s L today</string>
+    <string name="widget_amount">%1$s / %2$s L</string>
+    <string name="widget_btn">＋ Glass (%1$d ml)</string>
+    <string-array name="reminder_messages">
+        <item>💧 Time to drink water! Your body needs a glass now</item>
+        <item>🥤 A small glass of water boosts your energy today</item>
+        <item>💦 Don\'t forget to hydrate — have a glass of water</item>
+        <item>🌊 Qatrat Hayah reminds you: a glass of water, champ!</item>
+        <item>💧 Your body thanks you for every glass you drink</item>
+    </string-array>
+
+    <string name="logo_desc">Qatrat Hayah logo</string>
+    <string name="liters_of">L of %1$s</string>
+    <string name="goal_reached">🎉 Great! You hit your daily goal</string>
+    <string name="drink_btn">🥤 Drank a glass (%1$d ml)</string>
+    <string name="undo">Undo last glass</string>
+
+    <string name="goal_title">🎯 Daily goal: %1$s L</string>
+    <string name="base_goal">Base goal: %1$s L</string>
+    <string name="smart_goal">Smart goal (weather &amp; workouts)</string>
+    <string name="smart_hint">Uses your approximate location once a day to check the temperature. General estimates only, not medical advice.</string>
+    <string name="bonus_weather">🌡️ +%1$d ml for the heat (%2$d°C)</string>
+    <string name="bonus_workout">🏃 +%1$d ml for workouts</string>
+    <string name="workout_add">🏃 I worked out (+%1$d ml)</string>
+    <string name="workout_clear">Clear workouts</string>
+    <string name="weight_label">Your weight in kg (to calculate a suitable goal)</string>
+    <string name="calc_goal">Calculate my goal from my weight</string>
+
+    <string name="glass_title">🥛 Glass size</string>
+    <string name="ml_fmt">%1$d ml</string>
+
+    <string name="reminders_title">⏰ Reminders</string>
+    <string name="enable_reminders">Enable reminders</string>
+    <string name="smart_reminder">Smart reminders (more often when you\'re behind your goal)</string>
+    <string name="remind_every">Remind me every:</string>
+    <string name="min_fmt">%1$d min</string>
+    <string name="hour_one">1 hour</string>
+    <string name="hours_fmt">%1$s hours</string>
+    <string name="from_hour">From: %1$s</string>
+    <string name="to_hour">To: %1$s</string>
+    <string name="hour_fmt">%1$d:00 %2$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="quiet_title">🤫 Quiet hours (prayer / meetings)</string>
+    <string name="quiet_hint">Tap the hours you don\'t want reminders in</string>
+
+    <string name="sound_title">🔔 Sound &amp; vibration</string>
+    <string name="sound_current">Current sound: %1$s</string>
+    <string name="sound_default_name">Water drop (default)</string>
+    <string name="sound_silent">Silent</string>
+    <string name="sound_custom">Custom sound</string>
+    <string name="pick_sound">🎵 Pick a sound from your phone</string>
+    <string name="pick_title">Choose reminder sound</string>
+    <string name="default_sound_btn">💧 Default water drop sound</string>
+    <string name="vibrate">Vibrate with notification</string>
+    <string name="test_notif">🔔 Try a notification now</string>
+
+    <string name="theme_title">🌙 Appearance</string>
+    <string name="theme_auto">Auto</string>
+    <string name="theme_light">Light ☀️</string>
+    <string name="theme_dark">Dark 🌙</string>
+    <string name="lang_title">🌐 Language</string>
+    <string name="lang_auto">Auto (system)</string>
+
+    <string name="tip_title">💡 Tip of the day</string>
+    <string name="tip_next">Another tip</string>
+    <string-array name="tips">
+        <item>Drink a glass of water as soon as you wake up. Your body loses fluid overnight.</item>
+        <item>Pale yellow urine is a good sign of hydration; darker usually means you need more water.</item>
+        <item>Thirst shows up after your body starts losing fluids, so drink before you feel thirsty.</item>
+        <item>Signs of dehydration include headache, dry mouth, dizziness and tiredness.</item>
+        <item>A glass of water before a meal may help you feel fuller.</item>
+        <item>Keep a water bottle within reach all day. Seeing it reminds you to drink.</item>
+        <item>Hot weather and exercise raise your water needs, so drink more on those days.</item>
+        <item>Tea and coffee count toward your fluids, but water should stay your main drink.</item>
+        <item>Add lemon, cucumber or mint if plain water gets boring.</item>
+        <item>Sip small amounts through the day instead of gulping a lot at once.</item>
+        <item>Fruits and vegetables like watermelon and cucumber are full of water and help hydration.</item>
+        <item>Drink enough on busy, travel or flight days. It\'s easy to forget.</item>
+        <item>Mild dehydration can affect focus and mood.</item>
+        <item>If you have a kidney or heart condition, ask your doctor how much water is right for you.</item>
+    </string-array>
+
+    <string name="footer">Add the Qatrat Hayah widget: long-press an empty spot on your home screen and pick Widgets.\nIf notifications don\'t show, allow notifications and turn off battery optimization for the app.</string>
+</resources>
