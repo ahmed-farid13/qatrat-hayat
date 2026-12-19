@@ -15,6 +15,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
@@ -141,6 +142,15 @@ private fun hourLabel(ctx: Context, h: Int): String {
     return ctx.getString(R.string.hour_fmt, h12, period)
 }
 
+/** يقرأ رابط النغمة المختارة من نتيجة شاشة اختيار النغمات. */
+@Suppress("DEPRECATION")
+private fun pickedUri(data: Intent?): Uri? =
+    if (Build.VERSION.SDK_INT >= 33) {
+        data?.getParcelableExtra(RingtoneManager.EXTRA_RINGTONE_PICKED_URI, Uri::class.java)
+    } else {
+        data?.getParcelableExtra<Uri>(RingtoneManager.EXTRA_RINGTONE_PICKED_URI)
+    }
+
 private fun soundName(ctx: Context): String = when (val s = Prefs.sound(ctx)) {
     "" -> ctx.getString(R.string.sound_default_name)
     "silent" -> ctx.getString(R.string.sound_silent)
@@ -224,13 +234,7 @@ fun App(
         ActivityResultContracts.StartActivityForResult()
     ) { result ->
         if (result.resultCode == Activity.RESULT_OK) {
-            val data = result.data
-            val uri: Uri? = if (Build.VERSION.SDK_INT >= 33) {
-                data?.getParcelableExtra(RingtoneManager.EXTRA_RINGTONE_PICKED_URI, Uri::class.java)
-            } else {
-                @Suppress("DEPRECATION")
-                data?.getParcelableExtra(RingtoneManager.EXTRA_RINGTONE_PICKED_URI)
-            }
+            val uri = pickedUri(result.data)
             Prefs.setSound(ctx, uri?.toString() ?: "silent")
             Notifications.createChannel(ctx)
             tone = soundName(ctx)
